@@ -1,0 +1,21 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# macOS
+.DS_Store
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Java compilado
+*.class
+*.jar
+
+# Maven / Gradle (borra el que no uses)
+target/
+build/
+
+
+
